@@ -1,0 +1,284 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.offupi.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- QR camera scanning -->
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:5:5-65
+12-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:5:22-62
+13
+14    <!-- SIM info for USSD (dual-SIM selection) -->
+15    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+15-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:8:5-75
+15-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:8:22-72
+16    <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
+16-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:9:5-77
+16-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:9:22-74
+17    <uses-permission android:name="android.permission.CALL_PHONE" />
+17-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:10:5-69
+17-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:10:22-66
+18
+19    <!-- Boot receiver for resuming pending ops -->
+20    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+20-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:13:5-81
+20-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:13:22-78
+21
+22    <!-- Biometric -->
+23    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+23-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:16:5-72
+23-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:16:22-69
+24
+25    <uses-feature
+25-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:18:5-84
+26        android:name="android.hardware.camera"
+26-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:18:19-57
+27        android:required="true" />
+27-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:18:58-81
+28    <!-- suppress DeprecatedClassUsageInspection -->
+29    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+29-->[androidx.biometric:biometric:1.2.0-alpha05] C:\Users\aravi\.gradle\caches\8.14\transforms\dee043ffc349ec28cb2167d10a595f01\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:25:5-74
+29-->[androidx.biometric:biometric:1.2.0-alpha05] C:\Users\aravi\.gradle\caches\8.14\transforms\dee043ffc349ec28cb2167d10a595f01\transformed\biometric-1.2.0-alpha05\AndroidManifest.xml:25:22-71
+30
+31    <permission
+31-->[androidx.core:core:1.13.1] C:\Users\aravi\.gradle\caches\8.14\transforms\ff8a7dd1f9b522fc3c4f70155343ab6f\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+32        android:name="com.offupi.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+32-->[androidx.core:core:1.13.1] C:\Users\aravi\.gradle\caches\8.14\transforms\ff8a7dd1f9b522fc3c4f70155343ab6f\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+33        android:protectionLevel="signature" />
+33-->[androidx.core:core:1.13.1] C:\Users\aravi\.gradle\caches\8.14\transforms\ff8a7dd1f9b522fc3c4f70155343ab6f\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+34
+35    <uses-permission android:name="com.offupi.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+35-->[androidx.core:core:1.13.1] C:\Users\aravi\.gradle\caches\8.14\transforms\ff8a7dd1f9b522fc3c4f70155343ab6f\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+35-->[androidx.core:core:1.13.1] C:\Users\aravi\.gradle\caches\8.14\transforms\ff8a7dd1f9b522fc3c4f70155343ab6f\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+36    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+37    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+37-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+37-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:22-76
+38    <uses-permission android:name="android.permission.INTERNET" />
+38-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+38-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:22-64
+39
+40    <application
+40-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:20:5-38:19
+41        android:name="com.offupi.app.OffUPIApp"
+41-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:21:9-34
+42        android:allowBackup="false"
+42-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:25:9-36
+43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+43-->[androidx.core:core:1.13.1] C:\Users\aravi\.gradle\caches\8.14\transforms\ff8a7dd1f9b522fc3c4f70155343ab6f\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+44        android:extractNativeLibs="false"
+45        android:label="OffUPI"
+45-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:22:9-31
+46        android:supportsRtl="true"
+46-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:24:9-35
+47        android:theme="@style/Theme.OffUPI" >
+47-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:23:9-44
+48        <activity
+48-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:27:9-37:20
+49            android:name="com.offupi.app.MainActivity"
+49-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:28:13-41
+50            android:exported="true"
+50-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:29:13-36
+51            android:screenOrientation="portrait"
+51-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:32:13-49
+52            android:theme="@style/Theme.OffUPI"
+52-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:30:13-48
+53            android:windowSoftInputMode="adjustResize" >
+53-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:31:13-55
+54            <intent-filter>
+54-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:33:13-36:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:34:17-69
+55-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:34:25-66
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:35:17-77
+57-->D:\offupi\offupi_android\app\src\main\AndroidManifest.xml:35:27-74
+58            </intent-filter>
+59        </activity>
+60        <!--
+61        Service for holding metadata. Cannot be instantiated.
+62        Metadata will be merged from other manifests.
+63        -->
+64        <service
+64-->[androidx.camera:camera-core:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\1350f0df8502cf07016fceecec96f989\transformed\camera-core-1.4.0\AndroidManifest.xml:29:9-33:78
+65            android:name="androidx.camera.core.impl.MetadataHolderService"
+65-->[androidx.camera:camera-core:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\1350f0df8502cf07016fceecec96f989\transformed\camera-core-1.4.0\AndroidManifest.xml:30:13-75
+66            android:enabled="false"
+66-->[androidx.camera:camera-core:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\1350f0df8502cf07016fceecec96f989\transformed\camera-core-1.4.0\AndroidManifest.xml:31:13-36
+67            android:exported="false" >
+67-->[androidx.camera:camera-core:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\1350f0df8502cf07016fceecec96f989\transformed\camera-core-1.4.0\AndroidManifest.xml:32:13-37
+68            <meta-data
+68-->[androidx.camera:camera-camera2:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\80fd1897e100ebee1b1d14aa445ba5bd\transformed\camera-camera2-1.4.0\AndroidManifest.xml:30:13-32:89
+69                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+69-->[androidx.camera:camera-camera2:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\80fd1897e100ebee1b1d14aa445ba5bd\transformed\camera-camera2-1.4.0\AndroidManifest.xml:31:17-103
+70                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+70-->[androidx.camera:camera-camera2:1.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\80fd1897e100ebee1b1d14aa445ba5bd\transformed\camera-camera2-1.4.0\AndroidManifest.xml:32:17-86
+71        </service>
+72        <service
+72-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\502cfc140835f139c0af2145aaa2c6bb\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+73            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+73-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\502cfc140835f139c0af2145aaa2c6bb\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+74            android:directBootAware="true"
+74-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+75            android:exported="false" >
+75-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\502cfc140835f139c0af2145aaa2c6bb\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+76            <meta-data
+76-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\502cfc140835f139c0af2145aaa2c6bb\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+77                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+77-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\502cfc140835f139c0af2145aaa2c6bb\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+78                android:value="com.google.firebase.components.ComponentRegistrar" />
+78-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\502cfc140835f139c0af2145aaa2c6bb\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+79            <meta-data
+79-->[com.google.mlkit:vision-common:17.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\68c19368cb2a0d4e3a8e5124cc296c4d\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+80                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+80-->[com.google.mlkit:vision-common:17.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\68c19368cb2a0d4e3a8e5124cc296c4d\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+81                android:value="com.google.firebase.components.ComponentRegistrar" />
+81-->[com.google.mlkit:vision-common:17.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\68c19368cb2a0d4e3a8e5124cc296c4d\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+82            <meta-data
+82-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+83                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+83-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+84                android:value="com.google.firebase.components.ComponentRegistrar" />
+84-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+85        </service>
+86
+87        <provider
+87-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+88            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+88-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+89            android:authorities="com.offupi.app.mlkitinitprovider"
+89-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+90            android:exported="false"
+90-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+91            android:initOrder="99" />
+91-->[com.google.mlkit:common:18.11.0] C:\Users\aravi\.gradle\caches\8.14\transforms\8ea5e1ab824d5aec5fb3ae9847dc2ab6\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+92
+93        <activity
+93-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\aravi\.gradle\caches\8.14\transforms\90bb0a82e41c10a44bd40408a7954af9\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+94            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+94-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\aravi\.gradle\caches\8.14\transforms\90bb0a82e41c10a44bd40408a7954af9\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+95            android:exported="false"
+95-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\aravi\.gradle\caches\8.14\transforms\90bb0a82e41c10a44bd40408a7954af9\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+96            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+96-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\aravi\.gradle\caches\8.14\transforms\90bb0a82e41c10a44bd40408a7954af9\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+97
+98        <meta-data
+98-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\b3519fb4a40efd1fe6d4808828517dfa\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+99            android:name="com.google.android.gms.version"
+99-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\b3519fb4a40efd1fe6d4808828517dfa\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+100            android:value="@integer/google_play_services_version" />
+100-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\aravi\.gradle\caches\8.14\transforms\b3519fb4a40efd1fe6d4808828517dfa\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+101
+102        <provider
+102-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+103            android:name="androidx.startup.InitializationProvider"
+103-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+104            android:authorities="com.offupi.app.androidx-startup"
+104-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+105            android:exported="false" >
+105-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+106            <meta-data
+106-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+107                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+107-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+108                android:value="androidx.startup" />
+108-->[androidx.emoji2:emoji2:1.3.0] C:\Users\aravi\.gradle\caches\8.14\transforms\9cd29e455a06768488ccb8ce9c780aa5\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+109            <meta-data
+109-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\aravi\.gradle\caches\8.14\transforms\2a17248271f142867f5bc7af0bc3119e\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+110-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\aravi\.gradle\caches\8.14\transforms\2a17248271f142867f5bc7af0bc3119e\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:30:17-78
+111                android:value="androidx.startup" />
+111-->[androidx.lifecycle:lifecycle-process:2.8.6] C:\Users\aravi\.gradle\caches\8.14\transforms\2a17248271f142867f5bc7af0bc3119e\transformed\lifecycle-process-2.8.6\AndroidManifest.xml:31:17-49
+112            <meta-data
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+113                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+114                android:value="androidx.startup" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+115        </provider>
+116
+117        <service
+117-->[androidx.room:room-runtime:2.6.1] C:\Users\aravi\.gradle\caches\8.14\transforms\06e17bfd363ae0db3a26887591fc9154\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+118            android:name="androidx.room.MultiInstanceInvalidationService"
+118-->[androidx.room:room-runtime:2.6.1] C:\Users\aravi\.gradle\caches\8.14\transforms\06e17bfd363ae0db3a26887591fc9154\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+119            android:directBootAware="true"
+119-->[androidx.room:room-runtime:2.6.1] C:\Users\aravi\.gradle\caches\8.14\transforms\06e17bfd363ae0db3a26887591fc9154\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+120            android:exported="false" />
+120-->[androidx.room:room-runtime:2.6.1] C:\Users\aravi\.gradle\caches\8.14\transforms\06e17bfd363ae0db3a26887591fc9154\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+121
+122        <receiver
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+123            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+123-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+124            android:directBootAware="false"
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+125            android:enabled="true"
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+126            android:exported="true"
+126-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+127            android:permission="android.permission.DUMP" >
+127-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+129                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+129-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+132                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+132-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+135                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+135-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+136            </intent-filter>
+137            <intent-filter>
+137-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+138                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+138-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\aravi\.gradle\caches\8.14\transforms\e1fbf1ce4547f8f57cdb98356eda2822\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+139            </intent-filter>
+140        </receiver>
+141
+142        <service
+142-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+143            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+143-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+144            android:exported="false" >
+144-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+145            <meta-data
+145-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+146                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+146-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+147                android:value="cct" />
+147-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\aravi\.gradle\caches\8.14\transforms\47375deff01f1408644449a695a735de\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+148        </service>
+149        <service
+149-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+150            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+150-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+151            android:exported="false"
+151-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+152            android:permission="android.permission.BIND_JOB_SERVICE" >
+152-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+153        </service>
+154
+155        <receiver
+155-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+156            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+156-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+157            android:exported="false" />
+157-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\aravi\.gradle\caches\8.14\transforms\69268f57ef6009546c5291bb8792b20f\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+158    </application>
+159
+160</manifest>

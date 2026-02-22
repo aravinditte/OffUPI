@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.offupi.app-mergeReleaseResources-70:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\aravi\\.gradle\\caches\\8.14\\transforms\\1c3df2150558ab8768a997cf43da4c1c\\transformed\\appcompat-1.6.1\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

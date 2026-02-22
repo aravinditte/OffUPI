@@ -1,0 +1,34 @@
+{
+    "version": 1,
+    "description": "NPCI *99# menu mapping per bank. Default works for most banks.",
+    "banks": [
+        {
+            "id": "default",
+            "send_money_option": "1",
+            "upi_id_option": "2",
+            "confirm_yes": "1",
+            "confirm_no": "2"
+        },
+        {
+            "id": "sbi",
+            "send_money_option": "1",
+            "upi_id_option": "2",
+            "confirm_yes": "1",
+            "confirm_no": "2"
+        },
+        {
+            "id": "hdfc",
+            "send_money_option": "1",
+            "upi_id_option": "2",
+            "confirm_yes": "1",
+            "confirm_no": "2"
+        },
+        {
+            "id": "icici",
+            "send_money_option": "1",
+            "upi_id_option": "2",
+            "confirm_yes": "1",
+            "confirm_no": "2"
+        }
+    ]
+}
